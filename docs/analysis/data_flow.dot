@@ -1,0 +1,1 @@
+digraph G { rankdir=LR; node [shape=box]; CSV -> Python -> PostgreSQL; PostgreSQL -> Audit; PostgreSQL -> Mart -> pandas -> Export; Doctor -> PostgreSQL; Operator -> PostgreSQL; Analyst -> Mart; }
