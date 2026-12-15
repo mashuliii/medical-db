@@ -1,0 +1,142 @@
+[
+  {
+    "query": "2",
+    "label": "Анализы и оконная функция",
+    "planned_index": "ix_lab",
+    "index_definition": "lab (patientunitstayid, labresultoffset)",
+    "before": {
+      "first_execution_ms": 55.859,
+      "execution_ms": 48.369,
+      "planning_ms": 0.068,
+      "scan": "Seq Scan",
+      "used_indexes": "—",
+      "hit": 3529,
+      "read": 0,
+      "actual_rows": 68
+    },
+    "after": {
+      "first_execution_ms": 0.226,
+      "execution_ms": 0.121,
+      "planning_ms": 0.047,
+      "scan": "Bitmap Heap Scan, Bitmap Index Scan",
+      "used_indexes": "ix_lab",
+      "hit": 5,
+      "read": 0,
+      "actual_rows": 68
+    },
+    "speedup": 399.74380165289256,
+    "index_bytes": 4120576
+  },
+  {
+    "query": "4",
+    "label": "Назначения",
+    "planned_index": "ix_medication",
+    "index_definition": "medication (patientunitstayid)",
+    "before": {
+      "first_execution_ms": 4.294,
+      "execution_ms": 3.064,
+      "planning_ms": 0.046,
+      "scan": "Seq Scan",
+      "used_indexes": "—",
+      "hit": 626,
+      "read": 0,
+      "actual_rows": 44
+    },
+    "after": {
+      "first_execution_ms": 0.118,
+      "execution_ms": 0.026,
+      "planning_ms": 0.045,
+      "scan": "Bitmap Heap Scan, Bitmap Index Scan",
+      "used_indexes": "ix_medication",
+      "hit": 6,
+      "read": 0,
+      "actual_rows": 44
+    },
+    "speedup": 117.84615384615385,
+    "index_bytes": 565248
+  },
+  {
+    "query": "5",
+    "label": "Динамика показателей",
+    "planned_index": "ix_vitalperiodic",
+    "index_definition": "vitalperiodic (patientunitstayid, observationoffset)",
+    "before": {
+      "first_execution_ms": 61.611,
+      "execution_ms": 58.392,
+      "planning_ms": 0.056,
+      "scan": "Seq Scan",
+      "used_indexes": "—",
+      "hit": 8866,
+      "read": 2907,
+      "actual_rows": 550
+    },
+    "after": {
+      "first_execution_ms": 0.224,
+      "execution_ms": 0.079,
+      "planning_ms": 0.043,
+      "scan": "Index Scan",
+      "used_indexes": "ix_vitalperiodic",
+      "hit": 203,
+      "read": 0,
+      "actual_rows": 550
+    },
+    "speedup": 739.1392405063291,
+    "index_bytes": 36749312
+  },
+  {
+    "query": "6",
+    "label": "Лечебные мероприятия",
+    "planned_index": "ix_treatment",
+    "index_definition": "treatment (patientunitstayid)",
+    "before": {
+      "first_execution_ms": 2.877,
+      "execution_ms": 1.628,
+      "planning_ms": 0.025,
+      "scan": "Seq Scan",
+      "used_indexes": "—",
+      "hit": 531,
+      "read": 0,
+      "actual_rows": 26
+    },
+    "after": {
+      "first_execution_ms": 0.124,
+      "execution_ms": 0.024,
+      "planning_ms": 0.055,
+      "scan": "Index Scan",
+      "used_indexes": "ix_treatment",
+      "hit": 3,
+      "read": 0,
+      "actual_rows": 26
+    },
+    "speedup": 67.83333333333333,
+    "index_bytes": 327680
+  },
+  {
+    "query": "7",
+    "label": "Диагнозы",
+    "planned_index": "ix_diagnosis",
+    "index_definition": "diagnosis (patientunitstayid)",
+    "before": {
+      "first_execution_ms": 3.064,
+      "execution_ms": 1.339,
+      "planning_ms": 0.027,
+      "scan": "Seq Scan",
+      "used_indexes": "—",
+      "hit": 355,
+      "read": 0,
+      "actual_rows": 18
+    },
+    "after": {
+      "first_execution_ms": 0.095,
+      "execution_ms": 0.017,
+      "planning_ms": 0.039,
+      "scan": "Bitmap Heap Scan, Bitmap Index Scan",
+      "used_indexes": "ix_diagnosis",
+      "hit": 3,
+      "read": 0,
+      "actual_rows": 18
+    },
+    "speedup": 78.76470588235293,
+    "index_bytes": 237568
+  }
+]

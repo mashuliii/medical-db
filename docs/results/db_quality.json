@@ -1,0 +1,95 @@
+{
+  "total_rows": 2485286,
+  "tables": {
+    "hospital": {
+      "rows": 186,
+      "duplicate_keys": 0,
+      "missing": {
+        "hospitalid": 0,
+        "region": 18,
+        "numbedscategory": 28,
+        "teachingstatus": 0
+      }
+    },
+    "patient": {
+      "rows": 2520,
+      "duplicate_keys": 0,
+      "missing": {
+        "patientunitstayid": 0,
+        "hospitalid": 0,
+        "uniquepid": 0,
+        "age": 4,
+        "gender": 4,
+        "unittype": 0,
+        "unitdischargeoffset": 0,
+        "unitdischargestatus": 2
+      }
+    },
+    "diagnosis": {
+      "rows": 24978,
+      "duplicate_keys": 0,
+      "missing": {
+        "diagnosisid": 0,
+        "patientunitstayid": 0,
+        "diagnosisoffset": 0,
+        "diagnosisstring": 0,
+        "icd9code": 3772
+      }
+    },
+    "lab": {
+      "rows": 434660,
+      "duplicate_keys": 0,
+      "missing": {
+        "labid": 0,
+        "patientunitstayid": 0,
+        "labresultoffset": 0,
+        "labname": 0,
+        "labresult": 2721
+      }
+    },
+    "medication": {
+      "rows": 75604,
+      "duplicate_keys": 0,
+      "missing": {
+        "medicationid": 0,
+        "patientunitstayid": 0,
+        "drugname": 30661,
+        "drugstartoffset": 0,
+        "drugstopoffset": 0
+      }
+    },
+    "treatment": {
+      "rows": 38290,
+      "duplicate_keys": 0,
+      "missing": {
+        "treatmentid": 0,
+        "patientunitstayid": 0,
+        "treatmentoffset": 0,
+        "treatmentstring": 0
+      }
+    },
+    "vitalPeriodic": {
+      "rows": 1634960,
+      "duplicate_keys": 0,
+      "missing": {
+        "vitalperiodicid": 0,
+        "patientunitstayid": 0,
+        "observationoffset": 0,
+        "heartrate": 7066,
+        "sao2": 193260,
+        "respiration": 253609
+      }
+    },
+    "vitalAperiodic": {
+      "rows": 274088,
+      "duplicate_keys": 0,
+      "missing": {
+        "vitalaperiodicid": 0,
+        "patientunitstayid": 0,
+        "observationoffset": 0,
+        "noninvasivesystolic": 32280,
+        "noninvasivediastolic": 32265
+      }
+    }
+  }
+}

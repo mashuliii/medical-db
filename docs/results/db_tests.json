@@ -1,0 +1,14 @@
+{
+  "parameterized_select": "PASS",
+  "commit": "PASS",
+  "restore_original": "PASS",
+  "rollback": "PASS",
+  "rollback_sqlstate": "P0001",
+  "audit": "PASS",
+  "source_vs_db": "PASS",
+  "import_version": "2.0.1",
+  "row_count": 2485286,
+  "materialized_view_vs_pandas_source": "PASS",
+  "schema_sha256": "490e7e618b68a607afe336b4baee72145ea63341246bfddb8538348adde8a451",
+  "schema_repository_commit": "6c94c235e277e119245f1bcdb8facbee28c45805"
+}

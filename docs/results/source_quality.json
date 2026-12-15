@@ -1,0 +1,119 @@
+{
+  "total_rows": 2485286,
+  "tables": {
+    "hospital": {
+      "rows": 186,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "hospitalid": 0,
+        "region": 18,
+        "numbedscategory": 28,
+        "teachingstatus": 0
+      },
+      "sha256": "4ed356f9c4e7c8ce80e89241697e94b77f21c2f325cd6ad126794b1e92805ef4"
+    },
+    "patient": {
+      "rows": 2520,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "patientunitstayid": 0,
+        "hospitalid": 0,
+        "uniquepid": 0,
+        "age": 4,
+        "gender": 4,
+        "unittype": 0,
+        "unitdischargeoffset": 0,
+        "unitdischargestatus": 2
+      },
+      "sha256": "15e1eb52169828e3cfff3b67132a087298de4d0365bbb31bb294f6043bffd474"
+    },
+    "diagnosis": {
+      "rows": 24978,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "diagnosisid": 0,
+        "patientunitstayid": 0,
+        "diagnosisoffset": 0,
+        "diagnosisstring": 0,
+        "icd9code": 3772
+      },
+      "sha256": "c99770c25fdeaee1eb34e490f982bd17459bc8902f951a2ae23adef65e7b1b52"
+    },
+    "lab": {
+      "rows": 434660,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "labid": 0,
+        "patientunitstayid": 0,
+        "labresultoffset": 0,
+        "labname": 0,
+        "labresult": 2721
+      },
+      "sha256": "e06852850abeb65211bc22ac43f17121ba41b14656fac862396449af84d8273a"
+    },
+    "medication": {
+      "rows": 75604,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "medicationid": 0,
+        "patientunitstayid": 0,
+        "drugname": 30661,
+        "drugstartoffset": 0,
+        "drugstopoffset": 0
+      },
+      "sha256": "480a251570a27932110452f66f248061f712c306663c274f78f90875648cb720"
+    },
+    "treatment": {
+      "rows": 38290,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "treatmentid": 0,
+        "patientunitstayid": 0,
+        "treatmentoffset": 0,
+        "treatmentstring": 0
+      },
+      "sha256": "daefee030fa1ad29593dce880ad86bdfbdbb1e33fcb3e78fa21d71cb01a08628"
+    },
+    "vitalPeriodic": {
+      "rows": 1634960,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "vitalperiodicid": 0,
+        "patientunitstayid": 0,
+        "observationoffset": 0,
+        "heartrate": 7066,
+        "sao2": 193260,
+        "respiration": 253609
+      },
+      "sha256": "04dc093a2e77cd4c52ac7f2a47a8356fbb7456c7f15deb20d5abb1ca4303231d"
+    },
+    "vitalAperiodic": {
+      "rows": 274088,
+      "duplicate_keys": 0,
+      "orphan_rows": 0,
+      "invalid_numeric_values": 0,
+      "missing": {
+        "vitalaperiodicid": 0,
+        "patientunitstayid": 0,
+        "observationoffset": 0,
+        "noninvasivesystolic": 32280,
+        "noninvasivediastolic": 32265
+      },
+      "sha256": "c294f46647990cb648b3ebfa589e83f330bdc0c2c922b5e8f23aa0ef99954635"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+﻿query,index,before_ms,after_ms,scan_before,scan_after,hit_before,read_before,hit_after,read_after,speedup
+2,ix_lab,48.369,0.121,Seq Scan,"Bitmap Heap Scan, Bitmap Index Scan",3529,0,5,0,399.74380165289256
+4,ix_medication,3.064,0.026,Seq Scan,"Bitmap Heap Scan, Bitmap Index Scan",626,0,6,0,117.84615384615385
+5,ix_vitalperiodic,58.392,0.079,Seq Scan,Index Scan,8866,2907,203,0,739.1392405063291
+6,ix_treatment,1.628,0.024,Seq Scan,Index Scan,531,0,3,0,67.83333333333333
+7,ix_diagnosis,1.339,0.017,Seq Scan,"Bitmap Heap Scan, Bitmap Index Scan",355,0,3,0,78.76470588235293

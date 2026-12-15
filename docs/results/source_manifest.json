@@ -1,0 +1,34 @@
+{
+  "hospital.csv.gz": {
+    "sha256": "4ed356f9c4e7c8ce80e89241697e94b77f21c2f325cd6ad126794b1e92805ef4",
+    "rows": 186
+  },
+  "patient.csv.gz": {
+    "sha256": "15e1eb52169828e3cfff3b67132a087298de4d0365bbb31bb294f6043bffd474",
+    "rows": 2520
+  },
+  "diagnosis.csv.gz": {
+    "sha256": "c99770c25fdeaee1eb34e490f982bd17459bc8902f951a2ae23adef65e7b1b52",
+    "rows": 24978
+  },
+  "lab.csv.gz": {
+    "sha256": "e06852850abeb65211bc22ac43f17121ba41b14656fac862396449af84d8273a",
+    "rows": 434660
+  },
+  "medication.csv.gz": {
+    "sha256": "480a251570a27932110452f66f248061f712c306663c274f78f90875648cb720",
+    "rows": 75604
+  },
+  "treatment.csv.gz": {
+    "sha256": "daefee030fa1ad29593dce880ad86bdfbdbb1e33fcb3e78fa21d71cb01a08628",
+    "rows": 38290
+  },
+  "vitalPeriodic.csv.gz": {
+    "sha256": "04dc093a2e77cd4c52ac7f2a47a8356fbb7456c7f15deb20d5abb1ca4303231d",
+    "rows": 1634960
+  },
+  "vitalAperiodic.csv.gz": {
+    "sha256": "c294f46647990cb648b3ebfa589e83f330bdc0c2c922b5e8f23aa0ef99954635",
+    "rows": 274088
+  }
+}
